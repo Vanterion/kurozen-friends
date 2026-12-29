@@ -6,15 +6,11 @@
   <meta name="theme-color" content="#f5f5f7">
   <meta name="description" content="A little corner of the internet for the people I appreciate.">
   <title>Kurozen — Friends</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="config.js" defer></script>
   <script src="script.js" defer></script>
 </head>
-<body>
-  <div class="page-glow" aria-hidden="true"></div>
+<body id="top">
   <header class="topbar">
     <a class="wordmark" href="#" aria-label="Kurozen Friends home">K<span>.</span></a>
     <nav aria-label="Main navigation">
@@ -72,7 +68,7 @@
     <span>Made with a little care.</span>
   </footer>
 
-  <dialog id="friend-dialog" class="friend-dialog">
+  <dialog id="friend-dialog" class="friend-dialog" aria-labelledby="dialog-title">
     <button class="dialog-close" type="button" aria-label="ปิด">×</button>
     <div id="dialog-content"></div>
   </dialog>
